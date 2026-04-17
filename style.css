@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 20px;
+}
+
+.dashboard {
+    background: white;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.stat-box {
+    border: 1px solid #999;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.controls label {
+    margin-left: 10px;
+    font-size: 14px;
+}
+
+#canvas {
+    width: 100%;
+    height: 600px;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+}
+
+.box {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    border: 2px solid black;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+    user-select: none;
+}
+
+#player {
+    width: 80px;
+    height: 40px;
+    bottom: 50px;
+    left: 50px;
+}
+
+#target {
+    display: none; 
+}

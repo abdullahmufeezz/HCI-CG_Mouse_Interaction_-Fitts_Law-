@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitts's Law Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard">
+        <div class="stat-box">Lives: <span id="lives">● ● ●</span></div>
+        <div class="stat-box">Trial: <span id="trial-count">0</span></div>
+        <div class="stat-box">Avg Time: <span id="avg-time">—</span> ms</div>
+        <div class="stat-box">Last Time: <span id="last-time">—</span> ms</div>
+        
+        <div class="controls">
+            <label>Target Size (W):</label>
+            <select id="width-select">
+                <option value="60">Small</option>
+                <option value="126" selected>Medium</option>
+                <option value="200">Large</option>
+            </select>
+
+            <label>Distance (D):</label>
+            <select id="dist-select">
+                <option value="200">Short</option>
+                <option value="374" selected>Mid</option>
+                <option value="500">Long</option>
+            </select>
+
+            <button id="start-btn">Start</button>
+            <button id="reset-btn">Reset</button>
+        </div>
+    </div>
+
+    <div id="canvas">
+        <div id="player" class="box">PLAYER</div>
+        <div id="target" class="box">TARGET</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
